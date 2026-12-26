@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-25T07:05:00+00:00",
+  "mode": "dry_run",
+  "decisions": [
+    {
+      "factor_name": "momentum_20",
+      "decision": "promote",
+      "live_ic": 0.0812,
+      "expectancy": 0.0121,
+      "win_rate": 0.46,
+      "n_trades": 25,
+      "reason": "实盘 IC 0.0812 ≥ 0.05 且交易期望值 +0.0121 > 0"
+    },
+    {
+      "factor_name": "rsi_14",
+      "decision": "demote",
+      "live_ic": 0.004,
+      "expectancy": -0.003,
+      "win_rate": 0.52,
+      "n_trades": 18,
+      "reason": "实盘 IC 0.0040 < 0.01 或交易期望值 -0.0030 < 0"
+    }
+  ],
+  "synthetic": true
+}

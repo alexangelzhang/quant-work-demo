@@ -1,0 +1,28 @@
+{
+  "synthetic": true,
+  "date": "20261127",
+  "generated_at": "2026-12-05T16:48:54.804415+00:00",
+  "cash": 996944.14,
+  "equity_now": 1000010.2,
+  "today_trades": 2,
+  "pending_signals": 1,
+  "positions": [
+    {
+      "symbol": "600900",
+      "qty": 100,
+      "cost": 30.55,
+      "value": 3050.0,
+      "pnl": -0.0016
+    },
+    {
+      "symbol": "600519",
+      "qty": 100,
+      "cost": 1680.0,
+      "value": 168200.0,
+      "pnl": 0.0012
+    }
+  ],
+  "notes": [
+    "synthetic demo 数据（演示用，非真实运行产出）"
+  ]
+}

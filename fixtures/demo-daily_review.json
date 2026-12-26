@@ -1,0 +1,93 @@
+{
+  "synthetic": true,
+  "date": "20261127",
+  "generated_at": "2026-12-05T16:48:54.804415+00:00",
+  "decisions": [
+    {
+      "date": "2026-11-27",
+      "symbols": [
+        "600900"
+      ],
+      "action": "buy",
+      "confidence": 0.82,
+      "governor_status": "allow",
+      "requires_human": false,
+      "veto": false,
+      "summary": "合成：量能突破触发（demo）"
+    },
+    {
+      "date": "2026-11-27",
+      "symbols": [
+        "000333"
+      ],
+      "action": "buy",
+      "confidence": 0.61,
+      "governor_status": "require_human",
+      "requires_human": true,
+      "veto": true,
+      "summary": "合成：Red Team 异议达阈值 redteam_veto（demo）"
+    },
+    {
+      "date": "2026-11-27",
+      "symbols": [
+        "601318"
+      ],
+      "action": "buy",
+      "confidence": 0.55,
+      "governor_status": "reject",
+      "requires_human": false,
+      "veto": false,
+      "summary": "合成：too_many_symbols 违例被 governor 拒绝（demo）"
+    }
+  ],
+  "governor": {
+    "allow": 1,
+    "require_human": 1,
+    "reject": 1
+  },
+  "reject_reasons": [
+    {
+      "symbols": [
+        "601318"
+      ],
+      "reason": "too_many_symbols"
+    }
+  ],
+  "trades": [
+    {
+      "date": "2026-11-27",
+      "symbol": "600900",
+      "side": "buy",
+      "qty": 100,
+      "price": 30.51,
+      "pnl": null
+    },
+    {
+      "date": "2026-11-27",
+      "symbol": "600519",
+      "side": "buy",
+      "qty": 100,
+      "price": 1682.0,
+      "pnl": null
+    }
+  ],
+  "equity_mark": {
+    "open": 1000000.0,
+    "close": 1000010.2
+  },
+  "day_pnl": 10.2,
+  "preopen_check": {
+    "candidates_n": 4,
+    "hit_symbols": [],
+    "hit_rate": 0.0
+  },
+  "live_gap": {
+    "verdict": "ok",
+    "slippage_bps_mean": 4.2,
+    "fill_ratio_mean": 0.99,
+    "delay_s_mean": 0.8
+  },
+  "notes": [
+    "synthetic demo 数据（演示用，非真实运行产出）"
+  ]
+}

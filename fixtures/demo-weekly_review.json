@@ -1,0 +1,200 @@
+{
+  "synthetic": true,
+  "generated_at": "2026-12-05T16:48:54.804116+00:00",
+  "weeks": [
+    {
+      "week": "2026-W48",
+      "range": [
+        "2026-11-23",
+        "2026-11-27"
+      ],
+      "generated_at": "2026-12-05T16:48:54.804113+00:00",
+      "stats": {
+        "pnl": -440.0,
+        "win_rate": 0.0,
+        "decisions_total": 2,
+        "governor": {
+          "allow": 1,
+          "require_human": 0,
+          "reject": 1
+        },
+        "requires_human_count": 0,
+        "kb_new": {
+          "accepted": 1,
+          "rejected": 2
+        },
+        "kb_total": 21,
+        "live_gap": {
+          "verdict": "ok",
+          "slippage_bps_mean": 4.2,
+          "fill_ratio_mean": 0.99,
+          "delay_s_mean": 0.8
+        }
+      },
+      "equity_curve": [
+        {
+          "date": "2026-11-24",
+          "equity": 971850.0
+        },
+        {
+          "date": "2026-11-26",
+          "equity": 1001810.0
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2026-11-24",
+          "symbols": [
+            "000858"
+          ],
+          "action": "buy",
+          "confidence": 0.74,
+          "governor_status": "allow",
+          "requires_human": false,
+          "veto": false,
+          "summary": "合成：反转修复信号（demo）"
+        },
+        {
+          "date": "2026-11-25",
+          "symbols": [
+            "601318"
+          ],
+          "action": "sell",
+          "confidence": 0.55,
+          "governor_status": "reject",
+          "requires_human": false,
+          "veto": false,
+          "summary": "合成：流动性违例被 governor 拒绝（demo）"
+        }
+      ],
+      "trades": [
+        {
+          "date": "2026-11-24",
+          "symbol": "000858",
+          "side": "buy",
+          "qty": 200,
+          "price": 152.0,
+          "pnl": null
+        },
+        {
+          "date": "2026-11-26",
+          "symbol": "000858",
+          "side": "sell",
+          "qty": 200,
+          "price": 149.8,
+          "pnl": -460.0
+        }
+      ],
+      "kb_activity": [
+        {
+          "family": "rank|volume",
+          "count": 2
+        },
+        {
+          "family": "ts_corr|close,volume",
+          "count": 1
+        }
+      ],
+      "notes": [
+        "synthetic demo 数据（演示用，非真实运行产出）"
+      ]
+    },
+    {
+      "week": "2026-W47",
+      "range": [
+        "2026-11-16",
+        "2026-11-20"
+      ],
+      "generated_at": "2026-12-05T16:48:54.804103+00:00",
+      "stats": {
+        "pnl": 2250.0,
+        "win_rate": 0.5,
+        "decisions_total": 2,
+        "governor": {
+          "allow": 1,
+          "require_human": 1,
+          "reject": 0
+        },
+        "requires_human_count": 1,
+        "kb_new": {
+          "accepted": 1,
+          "rejected": 2
+        },
+        "kb_total": 21,
+        "live_gap": {
+          "verdict": "ok",
+          "slippage_bps_mean": 4.2,
+          "fill_ratio_mean": 0.99,
+          "delay_s_mean": 0.8
+        }
+      },
+      "equity_curve": [
+        {
+          "date": "2026-11-17",
+          "equity": 832000.0
+        },
+        {
+          "date": "2026-11-19",
+          "equity": 1002250.0
+        }
+      ],
+      "decisions": [
+        {
+          "date": "2026-11-16",
+          "symbols": [
+            "600519"
+          ],
+          "action": "buy",
+          "confidence": 0.82,
+          "governor_status": "allow",
+          "requires_human": false,
+          "veto": false,
+          "summary": "合成：动量信号触发（demo）"
+        },
+        {
+          "date": "2026-11-18",
+          "symbols": [
+            "300750"
+          ],
+          "action": "buy",
+          "confidence": 0.61,
+          "governor_status": "require_human",
+          "requires_human": true,
+          "veto": true,
+          "summary": "合成：Red Team 异议达阈值 redteam_veto（demo）"
+        }
+      ],
+      "trades": [
+        {
+          "date": "2026-11-17",
+          "symbol": "600519",
+          "side": "buy",
+          "qty": 100,
+          "price": 1680.0,
+          "pnl": null
+        },
+        {
+          "date": "2026-11-19",
+          "symbol": "600519",
+          "side": "sell",
+          "qty": 100,
+          "price": 1702.5,
+          "pnl": 2250.0
+        }
+      ],
+      "kb_activity": [
+        {
+          "family": "rank|volume",
+          "count": 2
+        },
+        {
+          "family": "ts_corr|close,volume",
+          "count": 1
+        }
+      ],
+      "notes": [
+        "synthetic demo 数据（演示用，非真实运行产出）"
+      ]
+    }
+  ]
+}

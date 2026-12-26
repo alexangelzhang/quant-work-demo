@@ -1,0 +1,40 @@
+{
+  "synthetic": true,
+  "generated_at": "2026-12-05T16:48:54.805212+00:00",
+  "data": {
+    "daily_prices": {
+      "available": true,
+      "latest_trade_date": "2026-11-27",
+      "stock_files": 708
+    },
+    "minute_prices": {
+      "available": true
+    },
+    "industry_classes": {
+      "available": true,
+      "rows": 124
+    }
+  },
+  "services": {
+    "platform": {
+      "ready": true
+    },
+    "paper_executor": {
+      "configured": true
+    }
+  },
+  "notifications": {
+    "channels": [
+      "dingtalk",
+      "feishu"
+    ]
+  },
+  "about": {
+    "version": "0.1.0",
+    "commit": "demo0000",
+    "data_baseline": "2026-11-27"
+  },
+  "notes": [
+    "synthetic demo 数据（演示用，非真实探测结果）"
+  ]
+}

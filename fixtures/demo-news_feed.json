@@ -1,0 +1,115 @@
+{
+  "synthetic": true,
+  "generated_at": "2026-12-05T16:48:54.806480+00:00",
+  "news_date": "2026-11-27",
+  "news": [
+    {
+      "date": "2026-11-27",
+      "code": "600276",
+      "title": "恒瑞医药：获四款药物临床试验批准通知书",
+      "source": "财联社",
+      "sentiment": 0.333,
+      "sentiment_label": "利好",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-27",
+      "code": "601012",
+      "title": "181家公司获机构调研（附名单）",
+      "source": "证券时报网",
+      "sentiment": 0.0,
+      "sentiment_label": "中性",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-27",
+      "code": "300750",
+      "title": "宁德时代：与车企签署长期供货协议",
+      "source": "财联社",
+      "sentiment": 0.5,
+      "sentiment_label": "利好",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-27",
+      "code": "000858",
+      "title": "五粮液：三季度营收同比增长",
+      "source": "证券时报网",
+      "sentiment": 0.2,
+      "sentiment_label": "利好",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "601318",
+      "title": "中国平安：前十月保费收入公告",
+      "source": "上海证券报",
+      "sentiment": 0.0,
+      "sentiment_label": "中性",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "600519",
+      "title": "贵州茅台：某经销商库存去化承压",
+      "source": "财联社",
+      "sentiment": -0.25,
+      "sentiment_label": "利空",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "002594",
+      "title": "比亚迪：新车型发布订单超预期",
+      "source": "财联社",
+      "sentiment": 0.4,
+      "sentiment_label": "利好",
+      "url": "https://example.com/news/demo"
+    },
+    {
+      "date": "2026-11-26",
+      "code": "600036",
+      "title": "招商银行：中间业务收入下滑引关注",
+      "source": "证券时报网",
+      "sentiment": -0.2,
+      "sentiment_label": "利空",
+      "url": "https://example.com/news/demo"
+    }
+  ],
+  "themes_date": "2026-11-27",
+  "themes": [
+    {
+      "theme": "AI算力",
+      "heat": 0.185,
+      "momentum": 0.021
+    },
+    {
+      "theme": "半导体芯片",
+      "heat": 0.152,
+      "momentum": 0.008
+    },
+    {
+      "theme": "新能源",
+      "heat": 0.117,
+      "momentum": -0.006
+    },
+    {
+      "theme": "机器人",
+      "heat": 0.094,
+      "momentum": 0.013
+    },
+    {
+      "theme": "医药生物",
+      "heat": 0.071,
+      "momentum": 0.002
+    },
+    {
+      "theme": "消费零售",
+      "heat": 0.056,
+      "momentum": -0.011
+    }
+  ],
+  "notes": [
+    "synthetic demo 数据（演示用，非真实采集结果）"
+  ]
+}

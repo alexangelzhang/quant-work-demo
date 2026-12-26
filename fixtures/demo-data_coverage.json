@@ -1,0 +1,109 @@
+{
+  "synthetic": true,
+  "generated_at": "2026-12-05T16:48:54.805362+00:00",
+  "reference_date": "2026-11-27",
+  "domains": [
+    {
+      "key": "daily_prices",
+      "name": "日线行情",
+      "status": "ok",
+      "latest_date": "2026-11-26",
+      "rows": 708,
+      "unit": "只标的",
+      "note": "708 只标的的日 K 线，最新交易日 2026-11-26。（合成示例）"
+    },
+    {
+      "key": "minute_prices",
+      "name": "分钟线",
+      "status": "ok",
+      "latest_date": "2026-11-26",
+      "rows": 120,
+      "unit": "只标的",
+      "note": "120 只标的的 1 分钟 K 线，最新时间 2026-11-26。（合成示例）"
+    },
+    {
+      "key": "industry_classes",
+      "name": "行业分类",
+      "status": "ok",
+      "latest_date": "2026-11-20",
+      "rows": 5223,
+      "unit": "行",
+      "note": "5223 条标的→行业映射；分类表无内嵌日期，最新日期取文件更新时间。（合成示例）"
+    },
+    {
+      "key": "news",
+      "name": "新闻舆情",
+      "status": "ok",
+      "latest_date": "2026-11-26",
+      "rows": 175000,
+      "unit": "条",
+      "note": "175000 条个股新闻，覆盖 560 只标的，最新采集日 2026-11-26。（合成示例）"
+    },
+    {
+      "key": "hotspot",
+      "name": "市场热点",
+      "status": "stale",
+      "latest_date": "2026-10-30",
+      "rows": 7200,
+      "unit": "条",
+      "note": "21 个题材共 7200 条热度记录（新闻标题关键词聚合），最新日期 2026-10-30，已陈旧。（合成示例）"
+    },
+    {
+      "key": "consensus_eps",
+      "name": "一致预期",
+      "status": "none",
+      "latest_date": null,
+      "rows": null,
+      "unit": "条",
+      "note": "机构一致预期 EPS 仅支持实时查询（同花顺），本地无落盘数据。"
+    },
+    {
+      "key": "valuation_history",
+      "name": "历史估值",
+      "status": "none",
+      "latest_date": null,
+      "rows": null,
+      "unit": "条",
+      "note": "历史估值日频序列（PE/PB 等）仅支持实时查询（baostock），本地无落盘数据。"
+    },
+    {
+      "key": "etf_shares",
+      "name": "ETF 份额",
+      "status": "none",
+      "latest_date": null,
+      "rows": null,
+      "unit": "条",
+      "note": "ETF 份额仅支持实时查询（沪深交易所），本地无落盘数据。"
+    },
+    {
+      "key": "hk_us_kline",
+      "name": "港美股K线",
+      "status": "none",
+      "latest_date": null,
+      "rows": null,
+      "unit": "只标的",
+      "note": "港美股日 K 线仅支持实时查询（东财/腾讯），本地无落盘数据。"
+    },
+    {
+      "key": "macro_cache",
+      "name": "宏观缓存",
+      "status": "ok",
+      "latest_date": "2026-11-27",
+      "rows": 5,
+      "unit": "个指标",
+      "note": "5 个宏观指标（china_lpr、china_m2、northbound、qvix、us10y），最近更新 2026-11-27。（合成示例）"
+    },
+    {
+      "key": "research_reports",
+      "name": "研报",
+      "status": "none",
+      "latest_date": null,
+      "rows": null,
+      "unit": "条",
+      "note": "个股研报列表仅支持实时查询（东财），本地无落盘数据。"
+    }
+  ],
+  "notes": [
+    "synthetic demo 数据（演示用，非真实探测结果）"
+  ]
+}

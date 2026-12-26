@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "date": "20261127",
+  "generated_at": "2026-12-05T16:48:54.804415+00:00",
+  "market": {
+    "regime": "trend_up",
+    "regime_cn": "趋势上行↑"
+  },
+  "candidates": [
+    {
+      "symbol": "600519",
+      "score": 0.86,
+      "votes": 3
+    },
+    {
+      "symbol": "000858",
+      "score": 0.74,
+      "votes": 2
+    },
+    {
+      "symbol": "300750",
+      "score": 0.69,
+      "votes": 2
+    },
+    {
+      "symbol": "601318",
+      "score": 0.62,
+      "votes": 1
+    }
+  ],
+  "pending_confirmations": [
+    {
+      "proposal_id": "20261127-buy-000333",
+      "symbols": [
+        "000333"
+      ],
+      "action": "buy",
+      "reason": "amount_missing",
+      "from_date": "2026-11-27"
+    },
+    {
+      "proposal_id": "20261126-buy-002594",
+      "symbols": [
+        "002594"
+      ],
+      "action": "buy",
+      "reason": "redteam_veto",
+      "from_date": "2026-11-26"
+    }
+  ],
+  "data_freshness": {
+    "daily_last_date": "20261126",
+    "universe_ok": true
+  },
+  "risk_alerts": [
+    {
+      "level": "warning",
+      "text": "市场高波动，建议降低仓位"
+    }
+  ],
+  "notes": [
+    "synthetic demo 数据（演示用，非真实运行产出）"
+  ]
+}

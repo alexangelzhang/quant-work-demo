@@ -1,0 +1,65 @@
+{
+  "synthetic": true,
+  "generated_at": "2026-12-05T16:48:54.807351+00:00",
+  "theses": [
+    {
+      "id": "demo0001",
+      "title": "合成：白酒龙头旺季动量延续",
+      "symbol": "600519",
+      "state": "active",
+      "created": "2026-11-20",
+      "updated": "2026-11-27",
+      "milestones": [
+        "跌破 20 日均线且放量",
+        "季度营收增速低于 10%"
+      ],
+      "milestone_hits": [],
+      "sources": [
+        "assistant_chat"
+      ],
+      "proposal_id": "20261124-buy-600519",
+      "governor_status": "allow",
+      "closed_reason": null
+    },
+    {
+      "id": "demo0002",
+      "title": "合成：新能源龙头产能过剩压制毛利",
+      "symbol": "300750",
+      "state": "invalidated",
+      "created": "2026-11-10",
+      "updated": "2026-11-25",
+      "milestones": [
+        "碳酸锂价格跌破 8 万元/吨"
+      ],
+      "milestone_hits": [
+        "碳酸锂价格跌破 8 万元/吨"
+      ],
+      "sources": [
+        "assistant_chat"
+      ],
+      "proposal_id": "20261112-buy-300750",
+      "governor_status": "require_human",
+      "closed_reason": "里程碑触发：碳酸锂价格跌破 8 万元/吨"
+    },
+    {
+      "id": "demo0003",
+      "title": "合成：高股息银行防御配置",
+      "symbol": "601318",
+      "state": "idea",
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "milestones": [
+        "股息率跌破 4%"
+      ],
+      "milestone_hits": [],
+      "sources": [],
+      "proposal_id": null,
+      "governor_status": null,
+      "closed_reason": null
+    }
+  ],
+  "count": 3,
+  "notes": [
+    "synthetic demo 数据（演示用，非真实运行产出）"
+  ]
+}

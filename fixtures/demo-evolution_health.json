@@ -1,0 +1,60 @@
+{
+  "synthetic": true,
+  "generated_at": "2026-12-05T16:48:54.807739+00:00",
+  "stagnation": {
+    "stagnant": true,
+    "rounds_without_gain": 4,
+    "best_seen": 0.92,
+    "current_best": 0.88,
+    "advice": "连续 4 轮样本外无显著提升：停止同维度调参；建议结构性转向——改变因子方向/股票池/持有期，而不是继续微调参数。",
+    "rounds": [
+      {
+        "cycle": 1,
+        "best_ic_ir": 0.61
+      },
+      {
+        "cycle": 2,
+        "best_ic_ir": 0.92
+      },
+      {
+        "cycle": 3,
+        "best_ic_ir": 0.88
+      },
+      {
+        "cycle": 4,
+        "best_ic_ir": 0.85
+      },
+      {
+        "cycle": 5,
+        "best_ic_ir": 0.88
+      }
+    ],
+    "source": "data/factor_dag.json",
+    "note": "现算口径：按 DAG 节点归集每轮最佳 ic_ir 后调用 stagnation.detect_stagnation。（合成示例）"
+  },
+  "transfer": {
+    "source_pool": "data/universe_pool.yaml",
+    "oos_split": "20250101",
+    "ir_threshold": 0.15,
+    "total": 120,
+    "survived": 114,
+    "survival_rate": 0.95,
+    "top_failures": [
+      {
+        "name": "ev_c2_20",
+        "expr": "ts_mean(high, 10) / (ts_mean(close, 10) + 0.0001)",
+        "reason": "target_ir_low",
+        "target_ic_ir": -0.055
+      },
+      {
+        "name": "ev_c50_02",
+        "expr": "ts_mean(close, 3) / (ts_mean(high, 3) + 0.0001)",
+        "reason": "target_ir_low",
+        "target_ic_ir": 0.041
+      }
+    ]
+  },
+  "notes": [
+    "synthetic demo 数据（演示用，非真实运行产出）"
+  ]
+}
