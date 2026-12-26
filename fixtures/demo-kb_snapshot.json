@@ -1,6 +1,6 @@
 {
   "synthetic": true,
-  "generated_at": "2026-11-29T00:00:00+00:00",
+  "generated_at": "2026-12-25T08:30:00+00:00",
   "source": "demo-kb_snapshot.json（合成样例，非真实 KB）",
   "top": [
     {
@@ -16,7 +16,7 @@
       "turnover": 0.041,
       "evidence_class": "dev",
       "family": "neg|close",
-      "eval_segment": "20261128-a1b2c3d4",
+      "eval_segment": "20261225-a1b2c3d4",
       "gates": {
         "g1_rho": 0.31,
         "g2_p": 0.004,
@@ -123,7 +123,7 @@
       "turnover": 0.067,
       "evidence_class": "dev",
       "family": "neg|close,volume",
-      "eval_segment": "20261128-a1b2c3d4",
+      "eval_segment": "20261225-a1b2c3d4",
       "gates": {
         "g1_rho": 0.62,
         "g2_p": 0.017,
@@ -210,7 +210,7 @@
       "turnover": 0.112,
       "evidence_class": "dev",
       "family": "rank|volume",
-      "eval_segment": "20261116-17f26f4f"
+      "eval_segment": "20261224-17f26f4f"
     },
     {
       "expr": "neg(ts_std(div(close, delay(close, 1)), 20))",
@@ -304,7 +304,7 @@
       "turnover": 0.035,
       "evidence_class": "dev",
       "family": "neg|close,open",
-      "eval_segment": "20261116-17f26f4f"
+      "eval_segment": "20261224-17f26f4f"
     },
     {
       "expr": "neg(ts_std(div(sub(close, open), delay(close, 1)), 20))",
@@ -319,7 +319,7 @@
       "turnover": 0.093,
       "evidence_class": "dev",
       "family": "neg|close,open",
-      "eval_segment": "20261128-a1b2c3d4",
+      "eval_segment": "20261225-a1b2c3d4",
       "gates": {
         "g1_rho": 0.18,
         "g2_p": 0.083,
@@ -406,7 +406,7 @@
       "turnover": 0.051,
       "evidence_class": "dev",
       "family": "neg|close",
-      "eval_segment": "20261128-a1b2c3d4"
+      "eval_segment": "20261225-a1b2c3d4"
     },
     {
       "expr": "neg(ts_std(div(close, ts_mean(close, 60)), 20))",
@@ -436,7 +436,7 @@
       "turnover": 0.087,
       "evidence_class": "dev",
       "family": "pos|amount",
-      "eval_segment": "20261116-17f26f4f"
+      "eval_segment": "20261224-17f26f4f"
     }
   ],
   "failures": [
@@ -532,7 +532,7 @@
       "turnover": 0.035,
       "evidence_class": "dev",
       "family": "neg|close,open",
-      "eval_segment": "20261116-17f26f4f"
+      "eval_segment": "20261224-17f26f4f"
     },
     {
       "expr": "neg(ts_std(div(sub(close, open), delay(close, 1)), 20))",
@@ -547,7 +547,7 @@
       "turnover": 0.093,
       "evidence_class": "dev",
       "family": "neg|close,open",
-      "eval_segment": "20261128-a1b2c3d4",
+      "eval_segment": "20261225-a1b2c3d4",
       "gates": {
         "g1_rho": 0.18,
         "g2_p": 0.083,
@@ -634,7 +634,7 @@
       "turnover": 0.051,
       "evidence_class": "dev",
       "family": "neg|close",
-      "eval_segment": "20261128-a1b2c3d4"
+      "eval_segment": "20261225-a1b2c3d4"
     },
     {
       "expr": "neg(ts_std(div(close, ts_mean(close, 60)), 20))",
@@ -664,7 +664,7 @@
       "turnover": 0.087,
       "evidence_class": "dev",
       "family": "pos|amount",
-      "eval_segment": "20261116-17f26f4f"
+      "eval_segment": "20261224-17f26f4f"
     }
   ],
   "family_distribution": {
@@ -708,7 +708,7 @@
     "mode": "research"
   },
   "burned_segments": [
-    "20261116-17f26f4f"
+    "20261224-17f26f4f"
   ],
   "gates_constants": {
     "novelty_rho_max": 0.9,

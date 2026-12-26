@@ -1,13 +1,17 @@
 {
   "_synthetic": true,
-  "trade_day": "2026-10-30",
+  "trade_day": "2026-12-25",
   "source": "runtime 日志 [AgentEvent] 行（合成 fixture，schema 对齐 app.py）",
   "agent_event": {
     "event_total": 9,
     "gate_blocked_total": 7,
     "gate_notified_total": 3,
     "gate_blocked_ratio": 0.778,
-    "top_reasons": ["low_confidence", "schema_invalid", "cooldown_active"],
+    "top_reasons": [
+      "low_confidence",
+      "schema_invalid",
+      "cooldown_active"
+    ],
     "status": "warning"
   },
   "agent_event_policy": {
@@ -17,65 +21,141 @@
     "streak_days": 3,
     "streak_threshold": 0.7,
     "streak_min_samples": 5,
-    "warnings": ["AGENT_GATE_BLOCK_RATIO_WARN: ratio 0.778 >= warn 0.7 (samples=9)"]
+    "warnings": [
+      "AGENT_GATE_BLOCK_RATIO_WARN: ratio 0.778 >= warn 0.7 (samples=9)"
+    ]
   },
   "events": [
     {
       "seq": 1,
       "event": "gate_blocked",
-      "trade_day": "2026-10-30",
-      "payload": { "summary": "gate: confidence 0.22 < min 0.40", "summary_cn": "置信度 0.22 低于下限 0.40", "reasons": ["low_confidence"], "notified": false }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "summary": "gate: confidence 0.22 < min 0.40",
+        "summary_cn": "置信度 0.22 低于下限 0.40",
+        "reasons": [
+          "low_confidence"
+        ],
+        "notified": false
+      }
     },
     {
       "seq": 2,
       "event": "proposal_valid",
-      "trade_day": "2026-10-30",
-      "payload": { "model": "deepseek-v3", "action": "buy", "confidence": 0.68, "risk_level": "medium", "decision_status": "ALLOW", "symbol_count": 1, "violation_count": 0 },
-      "symbols": ["600519.SH"]
+      "trade_day": "2026-12-25",
+      "payload": {
+        "model": "deepseek-v3",
+        "action": "buy",
+        "confidence": 0.68,
+        "risk_level": "medium",
+        "decision_status": "ALLOW",
+        "symbol_count": 1,
+        "violation_count": 0
+      },
+      "symbols": [
+        "600519.SH"
+      ]
     },
     {
       "seq": 3,
       "event": "gate_blocked",
-      "trade_day": "2026-10-30",
-      "payload": { "summary": "gate: proposal schema invalid", "summary_cn": "提案缺少 symbols 字段，已在入口拦截", "reasons": ["schema_invalid"], "notified": true }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "summary": "gate: proposal schema invalid",
+        "summary_cn": "提案缺少 symbols 字段，已在入口拦截",
+        "reasons": [
+          "schema_invalid"
+        ],
+        "notified": true
+      }
     },
     {
       "seq": 4,
       "event": "gate_blocked",
-      "trade_day": "2026-10-30",
-      "payload": { "summary": "gate: cooldown active for 601318.SH", "summary_cn": "601318.SH 处于冷却期，提案未进入 governor", "reasons": ["cooldown_active"], "notified": false }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "summary": "gate: cooldown active for 601318.SH",
+        "summary_cn": "601318.SH 处于冷却期，提案未进入 governor",
+        "reasons": [
+          "cooldown_active"
+        ],
+        "notified": false
+      }
     },
     {
       "seq": 5,
       "event": "gate_blocked",
-      "trade_day": "2026-10-30",
-      "payload": { "summary": "gate: confidence 0.35 < min 0.40", "summary_cn": "置信度 0.35 低于下限 0.40", "reasons": ["low_confidence"], "notified": true }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "summary": "gate: confidence 0.35 < min 0.40",
+        "summary_cn": "置信度 0.35 低于下限 0.40",
+        "reasons": [
+          "low_confidence"
+        ],
+        "notified": true
+      }
     },
     {
       "seq": 6,
       "event": "gate_blocked",
-      "trade_day": "2026-10-30",
-      "payload": { "summary": "gate: missing trade_day", "summary_cn": "缺少 trade_day，已按 fail-closed 拦截", "reasons": ["missing_trade_day"], "notified": false }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "summary": "gate: missing trade_day",
+        "summary_cn": "缺少 trade_day，已按 fail-closed 拦截",
+        "reasons": [
+          "missing_trade_day"
+        ],
+        "notified": false
+      }
     },
     {
       "seq": 7,
       "event": "proposal_valid",
-      "trade_day": "2026-10-30",
-      "payload": { "model": "deepseek-v3", "action": "buy", "confidence": 0.74, "risk_level": "high", "decision_status": "REQUIRE_HUMAN", "symbol_count": 1, "violation_count": 2 },
-      "symbols": ["603259.SH"],
-      "violations": ["single_order_value_above_limit", "position_concentration_above_limit"]
+      "trade_day": "2026-12-25",
+      "payload": {
+        "model": "deepseek-v3",
+        "action": "buy",
+        "confidence": 0.74,
+        "risk_level": "high",
+        "decision_status": "REQUIRE_HUMAN",
+        "symbol_count": 1,
+        "violation_count": 2
+      },
+      "symbols": [
+        "603259.SH"
+      ],
+      "violations": [
+        "single_order_value_above_limit",
+        "position_concentration_above_limit"
+      ]
     },
     {
       "seq": 8,
       "event": "gate_blocked",
-      "trade_day": "2026-10-30",
-      "payload": { "summary": "gate: cooldown active for 000001.SZ", "summary_cn": "000001.SZ 处于冷却期，提案未进入 governor", "reasons": ["cooldown_active"], "notified": true }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "summary": "gate: cooldown active for 000001.SZ",
+        "summary_cn": "000001.SZ 处于冷却期，提案未进入 governor",
+        "reasons": [
+          "cooldown_active"
+        ],
+        "notified": true
+      }
     },
     {
       "seq": 9,
       "event": "gate_daily_summary",
-      "trade_day": "2026-10-30",
-      "payload": { "blocked_count": 7, "event_total": 9, "notified_count": 3, "top_reasons": ["low_confidence", "schema_invalid", "cooldown_active"] }
+      "trade_day": "2026-12-25",
+      "payload": {
+        "blocked_count": 7,
+        "event_total": 9,
+        "notified_count": 3,
+        "top_reasons": [
+          "low_confidence",
+          "schema_invalid",
+          "cooldown_active"
+        ]
+      }
     }
   ]
 }

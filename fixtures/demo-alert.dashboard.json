@@ -7,7 +7,10 @@
     "title": "阶段模板：盘中联调",
     "goal": "盘中快速巡检 agent 事件与风控状态。",
     "recommended": "出现 warning 时先核对 strategy/config.py 阈值。",
-    "steps": ["查看 agent_event 摘要", "确认 Gate 拦截率低于阈值"]
+    "steps": [
+      "查看 agent_event 摘要",
+      "确认 Gate 拦截率低于阈值"
+    ]
   },
   "status": "alert",
   "brief": "[WARN] | stage=intraday | critical=0 | warning=1 | checks_failed=1 | AGENT_GATE_BLOCK_RATIO_WARN: 近 7 日拦截率超阈值。",
@@ -15,15 +18,43 @@
     "ok": false,
     "exit_code": 1,
     "diagnose_warning": null,
-    "report_path": "/Users/zhangyiqian/quant_trade/runtime/reports/live_ops_intraday_20261101.md",
-    "counts": { "critical": 0, "warning": 1, "info": 0 },
+    "report_path": "runtime/reports/live_ops_intraday_20261225.md",
+    "counts": {
+      "critical": 0,
+      "warning": 1,
+      "info": 0
+    },
     "failed_checks": 1
   },
   "cards": [
-    { "kind": "health", "title": "运行状态", "status": "warning", "value": "WARN", "detail": "AGENT_GATE_BLOCK_RATIO_WARN 触发" },
-    { "kind": "severity", "title": "问题统计", "status": "warning", "value": "critical=0 warning=1", "detail": "1 条 warning 命中规则" },
-    { "kind": "checks", "title": "预检结果", "status": "warning", "value": "failed=1", "detail": "py_compile 通过；pytest 1 项失败" },
-    { "kind": "agent_gate", "title": "AgentGate 指标", "status": "warning", "value": "blocked=12/17 ratio=70.6%", "detail": "notified=3" }
+    {
+      "kind": "health",
+      "title": "运行状态",
+      "status": "warning",
+      "value": "WARN",
+      "detail": "AGENT_GATE_BLOCK_RATIO_WARN 触发"
+    },
+    {
+      "kind": "severity",
+      "title": "问题统计",
+      "status": "warning",
+      "value": "critical=0 warning=1",
+      "detail": "1 条 warning 命中规则"
+    },
+    {
+      "kind": "checks",
+      "title": "预检结果",
+      "status": "warning",
+      "value": "failed=1",
+      "detail": "py_compile 通过；pytest 1 项失败"
+    },
+    {
+      "kind": "agent_gate",
+      "title": "AgentGate 指标",
+      "status": "warning",
+      "value": "blocked=12/17 ratio=70.6%",
+      "detail": "notified=3"
+    }
   ],
   "config": {
     "ALGO_ORDER_ENABLED": false,
@@ -43,21 +74,42 @@
   "checks": [
     {
       "name": "python3 -m py_compile all_days.py strategy/alpha/combiner.py strategy/adapter/qmt.py",
-      "command": ["python3", "-m", "py_compile", "all_days.py", "strategy/alpha/combiner.py", "strategy/adapter/qmt.py"],
+      "command": [
+        "python3",
+        "-m",
+        "py_compile",
+        "all_days.py",
+        "strategy/alpha/combiner.py",
+        "strategy/adapter/qmt.py"
+      ],
       "returncode": 0,
       "stdout": "",
       "stderr": ""
     },
     {
       "name": "python3 -m pytest -q tests/test_combiner.py tests/test_algo_order.py tests/test_data_manager.py tests/test_backtest.py",
-      "command": ["python3", "-m", "pytest", "-q", "tests/test_combiner.py", "tests/test_algo_order.py", "tests/test_data_manager.py", "tests/test_backtest.py"],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_combiner.py",
+        "tests/test_algo_order.py",
+        "tests/test_data_manager.py",
+        "tests/test_backtest.py"
+      ],
       "returncode": 1,
       "stdout": "..F....................................................................... [100%]\n1 failed, 72 passed in 0.81s",
       "stderr": "FAILED tests/test_algo_order.py::test_twap_slices - assert 5 == 3"
     }
   ],
   "findings": [
-    { "code": "AGENT_GATE_BLOCK_RATIO_WARN", "severity": "warning", "title": "近 7 日 Agent Gate 拦截率 70.6%，超阈值 70%", "count": 12 }
+    {
+      "code": "AGENT_GATE_BLOCK_RATIO_WARN",
+      "severity": "warning",
+      "title": "近 7 日 Agent Gate 拦截率 70.6%，超阈值 70%",
+      "count": 12
+    }
   ],
   "notify": {
     "channel": "qywx",
@@ -70,7 +122,10 @@
     "gate_blocked_total": 12,
     "gate_notified_total": 3,
     "gate_blocked_ratio": 0.706,
-    "top_reasons": ["risk_limit_exceeded", "cooldown_active"],
+    "top_reasons": [
+      "risk_limit_exceeded",
+      "cooldown_active"
+    ],
     "status": "warning"
   },
   "agent_event_policy": {
@@ -80,15 +135,17 @@
     "streak_days": 3,
     "streak_threshold": 0.7,
     "streak_min_samples": 5,
-    "warnings": ["AGENT_GATE_BLOCK_RATIO_WARN: ratio 0.706 >= warn 0.7 (samples=17)"]
+    "warnings": [
+      "AGENT_GATE_BLOCK_RATIO_WARN: ratio 0.706 >= warn 0.7 (samples=17)"
+    ]
   },
   "pending_confirmations": [
     {
-      "id": "prop-20261031-001",
+      "id": "prop-20261225-001",
       "action": "买入 600519 贵州茅台 100 股",
       "detail": "限价 ¥1680.00 · 金额 ¥168,000 · proposal → governor → human confirm",
       "verdict": "REQUIRE_HUMAN",
-      "created_at": "2026-10-31 10:21:44",
+      "created_at": "2026-12-25 10:21:44",
       "source": "strategy/agent/proposal.py"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "synthetic": true,
-  "date": "20261127",
-  "generated_at": "2026-12-05T16:48:54.804415+00:00",
+  "date": "20261225",
+  "generated_at": "2026-12-25T08:30:00+00:00",
   "market": {
     "regime": "trend_up",
     "regime_cn": "趋势上行↑"
@@ -30,26 +30,26 @@
   ],
   "pending_confirmations": [
     {
-      "proposal_id": "20261127-buy-000333",
+      "proposal_id": "20261225-buy-000333",
       "symbols": [
         "000333"
       ],
       "action": "buy",
       "reason": "amount_missing",
-      "from_date": "2026-11-27"
+      "from_date": "2026-12-25"
     },
     {
-      "proposal_id": "20261126-buy-002594",
+      "proposal_id": "20261224-buy-002594",
       "symbols": [
         "002594"
       ],
       "action": "buy",
       "reason": "redteam_veto",
-      "from_date": "2026-11-26"
+      "from_date": "2026-12-24"
     }
   ],
   "data_freshness": {
-    "daily_last_date": "20261126",
+    "daily_last_date": "20261224",
     "universe_ok": true
   },
   "risk_alerts": [

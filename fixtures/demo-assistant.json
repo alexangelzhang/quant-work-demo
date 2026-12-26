@@ -6,7 +6,7 @@
       "role": "user",
       "content": "帮我看看 600000 现在能不能买？",
       "proposal_refs": [],
-      "created_at": "2026-11-28T01:00:00"
+      "created_at": "2026-12-25T01:00:00"
     },
     {
       "id": 2,
@@ -16,7 +16,9 @@
         {
           "proposal_id": "demo-p1",
           "action": "buy",
-          "symbols": ["600000"],
+          "symbols": [
+            "600000"
+          ],
           "confidence": 0.62,
           "risk_level": "medium",
           "requires_human": true
@@ -28,7 +30,7 @@
         "oos_supported": false,
         "note": "技能执行与规格校验通过；本轮无 OOS 证据支持的准入因子，提案仅作开发参考（演示数据）。"
       },
-      "created_at": "2026-11-28T01:00:01"
+      "created_at": "2026-12-25T01:00:01"
     }
   ]
 }

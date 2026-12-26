@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-01-05T09:00:00+00:00",
+  "generated_at": "2026-12-25T08:30:00+00:00",
   "registered": true,
   "available": true,
   "synthetic": true,
   "active_model": "示例现役模型",
   "shadow_model": "示例表达式因子模型",
   "model_sha": null,
-  "registered_at": "2026-01-05T09:00:00+00:00",
+  "registered_at": "2026-12-25T09:00:00+00:00",
   "report": {
     "status": "unavailable",
     "reason": "合成演示：尚无足够前向影子观察周数据",
     "n_days": 0,
     "weekly": [
       [
-        "2026-W02",
+        "2026-W51",
         null,
         null
       ],
       [
-        "2026-W03",
+        "2026-W52",
         null,
         null
       ]
@@ -46,10 +46,10 @@
     }
   },
   "timeline": {
-    "generated_at": "2026-01-05T09:00:00+00:00",
+    "generated_at": "2026-12-25T09:00:00+00:00",
     "events": [
       {
-        "ts": "2026-01-05T09:00:00+00:00",
+        "ts": "2026-12-25T09:00:00+00:00",
         "kind": "candidate",
         "title": "示例候选登记",
         "detail": "合成演示工件已登记；按同候选池截面分位排名打分，只记不生效"

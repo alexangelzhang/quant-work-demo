@@ -1,10 +1,10 @@
 {
   "synthetic": true,
-  "generated_at": "2026-12-05T16:48:54.805212+00:00",
+  "generated_at": "2026-12-25T08:30:00+00:00",
   "data": {
     "daily_prices": {
       "available": true,
-      "latest_trade_date": "2026-11-27",
+      "latest_trade_date": "2026-12-25",
       "stock_files": 708
     },
     "minute_prices": {
@@ -32,7 +32,7 @@
   "about": {
     "version": "0.1.0",
     "commit": "demo0000",
-    "data_baseline": "2026-11-27"
+    "data_baseline": "2026-12-25"
   },
   "notes": [
     "synthetic demo 数据（演示用，非真实探测结果）"
